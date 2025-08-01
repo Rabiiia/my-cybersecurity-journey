@@ -9,9 +9,9 @@ I enjoy tracking my progress to stay motivated and reflect on what I've learned.
 
 ## 📊 Status
 
-| Funktion               | Status      |
-|------------------------|-------------|
-| Setup                 | ✅ Done     |
+| Funktion               | Status      |  Reflection     | 
+|------------------------|-------------|-----------------|
+| Setup                 | ✅ Done     | 
 | Login-system          | 🔧 not started |
 | Dashboard             | ⏳ not started |
 
